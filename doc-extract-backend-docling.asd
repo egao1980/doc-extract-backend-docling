@@ -1,11 +1,11 @@
 (defsystem "doc-extract-backend-docling"
-  :version "0.1.1"
+  :version "0.1.2"
   :description "docling-serve HTTP backend for doc-extract-protocol (injectable http-fn)"
   :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ((:version "doc-extract-protocol" "0.3.1")
                (:version "encoding-protocol" "0.3.0")
-               "json-protocol" "json-backend-jzon")
+               (:version "json-protocol" "0.22.0"))
   :serial t
   :pathname "src"
   :components ((:file "package")

@@ -1,7 +1,7 @@
 (in-package #:doc-extract-backend-docling)
 
-;;; JSON and base64 through the stack: json-protocol (json-backend-jzon) and
-;;; encoding-protocol. The exported names stay; no private codec.
+;;; JSON and base64 through the stack: json-protocol and encoding-protocol.
+;;; The exported names stay; no private codec.
 
 (defun base64-encode (octets)
   "RFC 4648 base64 of OCTETS (a string is encoded as UTF-8 first)."
